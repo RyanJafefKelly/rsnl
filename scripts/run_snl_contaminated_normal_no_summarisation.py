@@ -19,7 +19,7 @@ from rsnl.visualisations import plot_and_save_all
 def run_contaminated_normal(args):
     """Script to run the full inference task on contaminated normal example."""
     seed = args.seed
-    folder_name = "res/contaminated_normal/snl/seed_{}/".format(seed)
+    folder_name = "res/contaminated_normal/snl_no_summ/seed_{}/".format(seed)
 
     model = get_standard_model
     prior = get_prior()

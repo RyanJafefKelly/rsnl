@@ -1,7 +1,6 @@
-import os
 from io import open
 
-from setuptools import find_packages, setup
+from setuptools import setup
 
 with open('requirements.txt', 'r') as f:
     requirements = f.read().splitlines()
@@ -9,7 +8,7 @@ with open('requirements.txt', 'r') as f:
 # Note: removed all identity information from this file
 
 setup(name='rsnl',
-      version='0.0.1',
+      version='0.0.4',
       description='Package for RSNL algorithm for \
                    simulation-based inference',
       license='GPL',
